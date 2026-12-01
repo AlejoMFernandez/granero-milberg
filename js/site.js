@@ -1,4 +1,4 @@
-import { initKit } from '../kit/kit.js?v=1';
+import { initKit } from '../kit/kit.js?v=2';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];

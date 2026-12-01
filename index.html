@@ -27,9 +27,9 @@
 <link rel="preload" href="img/logo-claro.webp" as="image" fetchpriority="high">
 <link rel="preload" href="fonts/karla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/noche-560.webp" imagesrcset="img/noche-560.webp 560w, img/noche-960.webp 960w" imagesizes="(min-width:768px) 34vw, 100vw" fetchpriority="high">
-<link rel="stylesheet" href="kit/kit.css?v=1">
+<link rel="stylesheet" href="kit/kit.css?v=2">
 <link rel="stylesheet" href="css/fuentes.css?v=1" data-kit-fuentes>
-<link rel="stylesheet" href="css/site.css?v=6">
+<link rel="stylesheet" href="css/site.css?v=7">
 </head>
 <body>
 
@@ -321,9 +321,8 @@
         <a class="link-raya" href="https://wa.me/5491161837401" target="_blank" rel="noopener">WhatsApp 11 6183-7401</a>
       </div>
     </div>
-    <div class="mapa rv">
-      <iframe title="Mapa de Granero, Olivares 190, Rincón de Milberg" src="https://maps.google.com/maps?ll=-34.40545,-58.61952&amp;z=15&amp;t=m&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      <span class="mapa__pin" aria-hidden="true"><img src="img/granero-claro.webp" width="559" height="300" alt="" loading="lazy"></span>
+    <div class="mapa rv" data-kit-mapa data-lat="-34.4054493" data-lng="-58.6195242" data-zoom="15.5" data-nombre="Granero Cocina &amp; Grill" data-direccion="Olivares 190, Rincón de Milberg" data-filtro="grayscale(.25) contrast(1.05)" data-globo-alto="100" aria-label="Mapa: Granero, Olivares 190, Rincón de Milberg">
+      <template data-kit-mapa-pin><span class="mapa__pin"><img src="img/granero-claro.webp" width="559" height="300" alt=""></span></template>
     </div>
   </div>
 </section>
@@ -337,6 +336,6 @@
   <p class="credito">Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
 </footer>
 
-<script type="module" src="js/site.js?v=2"></script>
+<script type="module" src="js/site.js?v=3"></script>
 </body>
 </html>
